@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+build/
+.env
+.venv/
+venv/
+.envrc
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml

@@ -1,0 +1,15 @@
+streamlit>=1.30
+pdfplumber>=0.11.0
+pdf2image>=1.17.0
+pillow>=10.0.0
+pytesseract>=0.3.10
+pandas>=2.2.0
+openpyxl>=3.1.2        # xlsx 読み込み
+python-docx>=1.1.0     # docx
+python-pptx>=0.6.23    # pptx（不要なら削除可）
+pillow-heif>=0.14.0    # HEIC対応（不要なら削除可）
+
+# --- QRコード生成関連 ---
+qrcode[pil]>=7.4.2      # QRコード生成（PIL連携）
+validators>=0.22.0      # URL形式チェック
+svgwrite>=1.4.3         # SVG出力サポート
